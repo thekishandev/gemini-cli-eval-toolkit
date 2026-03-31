@@ -1,0 +1,21 @@
+{
+  "name": "gemini-cli-eval-toolkit",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "eval:coverage": "ts-node src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/glob": "^8.1.0",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^25.5.0",
+    "glob": "^13.0.6",
+    "js-yaml": "^4.1.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  }
+}
